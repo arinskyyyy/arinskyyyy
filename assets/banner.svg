@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 168" width="840" height="168" role="img" aria-label="Skyy (@arinskyyyy)">
+  <style>
+    .name {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      font-size: 30px;
+      font-weight: 600;
+      fill: #f0f6fc;
+      letter-spacing: -0.6px;
+    }
+    .meta {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 12.5px;
+      fill: #8b949e;
+    }
+    .sub {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      font-size: 14.5px;
+      fill: #c9d1d9;
+    }
+    .tick-label {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 10px;
+      fill: #6e7681;
+    }
+  </style>
+
+  <!-- Card -->
+  <rect x="1" y="1" width="838" height="166" rx="10" ry="10" fill="#0d1117" stroke="#30363d" stroke-width="1" />
+
+  <!-- Minimal Swiss-style geometric mark (top-right) -->
+  <g transform="translate(754, 34)">
+    <rect x="0" y="0" width="44" height="44" rx="6" fill="none" stroke="#30363d" stroke-width="1.2" />
+    <line x1="0" y1="22" x2="44" y2="22" stroke="#21262d" stroke-width="1" />
+    <line x1="22" y1="0" x2="22" y2="44" stroke="#21262d" stroke-width="1" />
+    <circle cx="22" cy="22" r="5" fill="#58a6ff" />
+  </g>
+
+  <!-- Identity -->
+  <text x="36" y="56" class="name">Skyy</text>
+  <text x="116" y="54" class="meta">@arinskyyyy · he/him</text>
+  <text x="36" y="86" class="sub">B.Tech Computer Science Engineering — AI &amp; Machine Learning</text>
+
+  <!-- Minimal Blueprint Ruler Divider -->
+  <line x1="36" y1="122" x2="804" y2="122" stroke="#21262d" stroke-width="1" />
+  <line x1="36" y1="118" x2="36" y2="126" stroke="#58a6ff" stroke-width="1.5" />
+  <line x1="292" y1="119" x2="292" y2="125" stroke="#30363d" stroke-width="1" />
+  <line x1="548" y1="119" x2="548" y2="125" stroke="#30363d" stroke-width="1" />
+  <line x1="804" y1="118" x2="804" y2="126" stroke="#30363d" stroke-width="1" />
+
+  <text x="44" y="142" class="tick-label">01 DATA PIPELINES</text>
+  <text x="300" y="142" class="tick-label">02 AI &amp; ML</text>
+  <text x="556" y="142" class="tick-label">03 WEB DEV</text>
+</svg>
