@@ -8,6 +8,6 @@
 
 <br />
 
-<sub>[Email](mailto:darkskyy.px@gmail.com) &nbsp;·&nbsp; [X](https://x.com/arinskyyyyy) &nbsp;·&nbsp; [GitHub](https://github.com/arinskyyyy)</sub>
+<sub>[Email](mailto:darkskyy.px@gmail.com) &nbsp;·&nbsp; [Linktree](https://linktr.ee/arinskyyyy) &nbsp;·&nbsp; [X](https://x.com/arinskyyyyy) &nbsp;·&nbsp; [GitHub](https://github.com/arinskyyyy)</sub>
 
 </div>
