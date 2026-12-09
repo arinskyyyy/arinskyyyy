@@ -1,36 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 104" width="820" height="104" role="img" aria-label="SKYY — @arinskyyyy">
-  <rect x="0" y="0" width="820" height="104" fill="#FBF6E7" />
-  <line x1="28" y1="0" x2="28" y2="104" stroke="#E8DCC0" stroke-width="1" />
-  <rect x="0.5" y="0.5" width="819" height="103" fill="none" stroke="#E2D6B8" stroke-width="1" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 100" width="820" height="100" role="img" aria-label="Skyy — @arinskyyyy">
+  <defs>
+    <clipPath id="avatarClip">
+      <circle cx="764" cy="50" r="26" />
+    </clipPath>
+  </defs>
+  <rect x="0" y="0" width="820" height="100" fill="#FBF6E7" />
+  <line x1="28" y1="0" x2="28" y2="100" stroke="#E8DCC0" stroke-width="1" />
+  <rect x="0.5" y="0.5" width="819" height="99" fill="none" stroke="#E2D6B8" stroke-width="1" />
 
   <!-- Top subtle journal tab label -->
   <rect x="48" y="16" width="112" height="18" fill="#F4EBD3" stroke="#E2D6B8" stroke-width="1" />
   <text x="57" y="28.5" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace' font-size="9" font-weight="700" letter-spacing="0.8" fill="#6E6450">FIELD JOURNAL</text>
 
-  <!-- Pixel-style Title with subtle warm paper shadow -->
-  <text x="50" y="68" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace' font-size="30" font-weight="800" letter-spacing="3" fill="#E2D6B8">SKYY</text>
-  <text x="48" y="66" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace' font-size="30" font-weight="800" letter-spacing="3" fill="#2B2418">SKYY</text>
+  <!-- Title -->
+  <text x="50" y="72" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace' font-size="30" font-weight="800" letter-spacing="2" fill="#E2D6B8">Skyy</text>
+  <text x="48" y="70" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace' font-size="30" font-weight="800" letter-spacing="2" fill="#2B2418">Skyy</text>
 
   <!-- Handle & Role -->
-  <text x="166" y="62" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace' font-size="12" font-weight="700" letter-spacing="0.8" fill="#3E7D4C">@arinskyyyy</text>
-  <text x="272" y="62" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace' font-size="11" fill="#6E6450">· web developer</text>
+  <text x="150" y="66" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace' font-size="12" font-weight="700" letter-spacing="0.6" fill="#3E7D4C">@arinskyyyy</text>
+  <text x="254" y="66" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace' font-size="11.5" fill="#6E6450">· Web Developer</text>
 
-  <!-- Ink rule -->
-  <line x1="48" y1="84" x2="736" y2="84" stroke="#2B2418" stroke-width="2" opacity="0.85" />
-
-  <!-- Matching Pixel Meadow Sprout & Sun Emblem on Right -->
-  <g transform="translate(748, 28)" shape-rendering="crispEdges">
-    <rect x="0" y="0" width="40" height="40" fill="#F4EBD3" stroke="#E2D6B8" stroke-width="1" />
-    <rect x="2" y="2" width="36" height="26" fill="#3E86D8" />
-    <rect x="2" y="28" width="36" height="10" fill="#6FC05A" />
-    <!-- Pixel Sun -->
-    <rect x="26" y="6" width="6" height="6" fill="#FFF1A8" />
-    <!-- Pixel Sprout / Tree -->
-    <rect x="14" y="16" width="10" height="8" fill="#3E7D4C" />
-    <rect x="16" y="13" width="6" height="3" fill="#4EAF58" />
-    <rect x="18" y="24" width="2" height="6" fill="#7A5A33" />
-    <!-- Pixel Cloud -->
-    <rect x="6" y="8" width="10" height="3" fill="#FFFFFF" />
-    <rect x="8" y="6" width="5" height="2" fill="#FFFFFF" />
-  </g>
+  <!-- GitHub Profile Picture (Top Right) -->
+  <circle cx="764" cy="50" r="28" fill="#F4EBD3" stroke="#E2D6B8" stroke-width="1.5" />
+  <image href="data:image/jpeg;base64,/9j/2wCEAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDIBCQkJDAsMGA0NGDIhHCEyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMv/AABEIAIAAgAMBIgACEQEDEQH/xAGiAAABBQEBAQEBAQAAAAAAAAAAAQIDBAUGBwgJCgsQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+gEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoLEQACAQIEBAMEBwUEBAABAncAAQIDEQQFITEGEkFRB2FxEyIygQgUQpGhscEJIzNS8BVictEKFiQ04SXxFxgZGiYnKCkqNTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqCg4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2dri4+Tl5ufo6ery8/T19vf4+fr/2gAMAwEAAhEDEQA/APn+pbeN5riOKPdvc7QF6nPFRk5A9vap4olFo9yLlElR1VYsHc2c5IOMcYHfvQwuluF9Y3Om3stndxNFcRMVdGGCpHY1AuSwAxk8c0+aVp38x3d5G5dmOSTmnR2ztbSXJR/JQhC4HAYgkD9DQN6vQhqSJ8blJVQ42klc45B/Dp2phGBnI6dKmjt3liaRUIRB8zkHB9vrQJhLEkV68UM6TIr4WUDCsM9cHt9aiXbhgVJYjCkHGDn9aeLeRrVrgbfLVwh+YZyQSOOvY81GQAqncDnsO1FgAYyMjI7iprr7LvT7L5uzy13+bjO/HzYx2z0qNY8qWZgg2kqWB+bHYU9IV+zSTmdEdGULGc7nznkduMfrRYCNWAVgUBJGASTxU1xbiAo4minVgpyhOMkAkHoeM4NQHGBgnPekoAUnIA449qt2+l3t1p9zfQwO9tbECaQDhM9M1UUlGDDqORxT1nmjiaJZGEb/AHlB4NNW6id+g65ijilAjuFnBRWLKCMEjJHPcHioaKKQwp5XEYY9zx6e/wDSiSGWJY2kjZBIu9CwxuGcZHtwaUSs0aRSMxiQkquehOMn9BQB3HgvwKNUtW1jVCF01DtjQNgztjJ57Ad8c54rS1PxDpulIYNLsYEAGNyxgevtk9O9bWtaoND8GWOnRP5aRQqgX++T1Pt1968slkEmWY9f0r2lH6tBRj8T3Z4kI/XKjqVL8q0S6E2oTrfMrTW0cZY8SJHtJ/Lg9RUC6zqFnpdxpKSKtpOVaRdg+bbnBz+JqB2k2IAx2LkqM9M9f5VXmLEruBBx3HbtXBXjdc3U9aEUlZbEZyFwRjPI4pXGMfIVwBnPf3pMcgE49zSVyGoueMUZ4xzSAZ6UpIwAM++T3oAsWMInmZTPFCQjMpkzhiBkKMDqT0zxVcHBHAyD9aSigBwYALlFODnnPPtTe3SiigApSvXDA47+tLHGZZUjXG5iFGTgc+56UskRilkicruQlTg5BI9CKLAG6SXYhZmwNqAnOOc4H4n9abjk5OCPWlVykgdCVZTkH0pGYsxZiSScknvQB2Go6ouseF7EDDTQL5cq91IHB+hA/wDr1zKoxR2KkhR1x0p8t3FHcJ9i84Wyqv7uZgSTgbunYnOPwqMXakndHwewNd31rns57nNSo+yjyx23+8bvZx7CopDlsenvmleVmGBgD2pgGQTxx71hVq8ysjdIQ4zxUkEQmnjiMiRB2A3ucKvufamEEHBowcZxx61gUKcZbJ6dMDrTScnJoooAXJxjt6Uh5NORQzYLBeDyabQAueMYH1oVmQkqSCQRx6GkoxxmgAooooAKKlt5vs86y+VHJtz8ki5U8dxUeSARyAeooASiiigAqQQSm3M4jbygwQvjjcRnH6GmFiwUHHyjAwMUZOMZOPSmAEYx05pS7FAhPygkgemaQYzzn8KSkAoxnkH8KSijOetABSk5x7UoUFWO4AjoOcmkAyeSB9aAEp8SLI+15BGNpO4jPIGQPx6UzPFFACg4YEgHHY96CMAe9OlikhkKSRvG3B2uMHB5H6U044wD70AJT3dpCXdstwP0xTKlFtObcziJ/JBxvxxn60ARUUDHOfwooAKUjHfNIevHSigBVYowZTgikqXz3+y/Z8Ls3787RnOMdeuPaoiSepoAUAnOATjk+1JTlLgNtYgMMNzgEdcfypyx5zjkA9OhNNRbAjxRUvlMRnGKXyW29BnHOTVezkBCKKlMbcDA6+mKYUPJxxnpScWgFklkmffK7O2ANzHJwBgUynFecDJ/CjaAeW/LmlZgNrRXW79dDbRhOfsLSiUxdt3rWdRUtJ7gKSSckk9uaSiimA93Ro41WMKyg7mz97mmVbt9Lvrqwur6C1kktbXb58qj5Y9xwM1XVSAGA59D3FNK4CMD1KgVJt3McAc85xipEt888cn14FWIoRgsVLKP7q5rohQb3FuQRwZXGCc1OtuSOeBWndaXdadJGl3ayW7yIJFWRcEqehqELXbTw6augKwtxzySKUwr0q0Fz2pRHntXQsNfYV0UfsxOab5BzgDir+z/AGaQp7VLwtg0M5oSoJwQOlV2hwO2QPfrWuU4qNolxgjiuephRmOEYozAcLjNNopTjJwMDtmvLGCgMwBYKCep6CkxminoMnAPNNK7sA6OM55AGD1PNWVVtuwZI7qelEaL0LD2yKtRgbTtxj1FdtKkhK4yIB2IKKFXttAJP1x0qwAeDk8cVFbpgOc5y5B/IVbVPcYrtw9K6uU23oIFLfSpFTpUscJIHFW4rJ5BwrH1xmvVhSUVdmlLDVKvwopBfbtTxGx/hNbMGkSSLnbgdye1TrpmBg4BwxzkEEDpim61NaXPRp5RJ/GzAELngDmg27en1rqYdFZkDZDHuoBGOfXHp6VE2lv5pAGFB6kD0qFiaLbV9jdZRT6yOXa3OScfh/SmvFx0PsDXSyae64JjIAxnOCffpVZrIGTCoTnpx1rNypz+FoHk2l4s88pw27WyTu7ADim0V8qeEABJwBk1ZhUfe2/SoFBBBzj0q7EOcA4Het6MbsTJUjV0JAwPXNOg2iJmVsrnrTZpk+zShSCwO3g9iB/9emaazlXRVB75/St5V4QafQ1hScp8pZV1hs5nbqJCBz3wKt6KXvoCrAM6tjjqc1k3CM6mIbMq+SWYA8gcc/Slt2ntIZjHNsYjGY5Rn16DntU/W5xalHZHTS5YVfejdJam3rc8mmJAsLpukO4+wB9DXYaTbRz2MdyvG9A+4Hgd+vtXltzJ5qQl3leULhi54A7AfhW3B4hkg8LT6YN/7zAQjooJO7n8OnHU1FXH1m24vRnbQx0VUm7WVtF6HqqaeksD27wxyxyYJWRAwPPv7/545zJPD0i6rbRwXEsVrOCWRHI27P7vbBz07Y4rnfB/iC5uPFc5uSSJoUSTPAV1AAPPTknj1NdfH4k0i+160toLsM6h9zbcKCQO5H4V5VbGVYTat5ndGVKrBVO7t+P+RpWelWlorrBBFGHwSyRjcx9z1P8AOnLZRsjFdvvjuff/AD/9bZS3xHhlJ9e+fz+lH9mxPqEbuvJjc9B1yvJyOTyfzrgjmEm3fQ6lyR2RiyaYhw2AVIznHX8fxqpJpCkDjgjBBHGOvHXNdTKk73RjaJHVV3F9/JBPoRjPHrVYx7y2EbbzwR/L8jWSx9XoaxqWP//Z" x="738" y="24" width="52" height="52" clip-path="url(#avatarClip)" preserveAspectRatio="xMidYMid slice" />
 </svg>
